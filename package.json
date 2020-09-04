@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "webpack --mode development -w",
-    "start": "webpack-dev-server --mode development -w --open --hot",
+    "dev": "node init && webpack --mode development -w",
+    "start": "node init && webpack-dev-server --mode development -w --open --hot",
     "json-server": " json-server --watch db.json --port 3004"
   },
   "author": "",
